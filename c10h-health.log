@@ -1,0 +1,6 @@
+==== 2026-12-02 03:16:18 +08 ====
+hermes: Hermes Agent v0.23.5 (2026.9.24) · stable · local a428f5344f77
+state.db: 655360 bytes
+USER.md: 87 bytes
+cron jobs: 2
+gateway.pid: {"pid": 2028, "kind": "hermes-gateway", "argv": ["/home/user/.hermes/hermes-agent/hermes_cli/main.py", "gateway", "run", "--quiet", "--idle-exit"], "start_time": 379172, "hermes_home": "/home/user/.hermes", "pidns": "4026532395"}
